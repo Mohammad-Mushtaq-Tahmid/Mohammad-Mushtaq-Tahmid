@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Mushtaq Tahmid: CS Student, Developer, AI Enthusiast. Building Ideas Into Technology"/>
+<img src="./hero.svg" width="100%" alt="Mohammad Mushtaq Tahmid: CS Student | AI &amp; Software Development | Cybersecurity Explorer | Building, Learning &amp; Innovating."/>
 
 <br/>
 
