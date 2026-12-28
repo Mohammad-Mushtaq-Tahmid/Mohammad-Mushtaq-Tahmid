@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=00FF9C&background=0D1117&center=true&vCenter=true&width=750&height=80&lines=%3E+whoami;%3E+Mohammad+Mushtaq+Tahmid;%3E+CS+Student+%7C+Developer+%7C+AI+Enthusiast;%3E+Building+Ideas+Into+Technology" alt="Mohammad Mushtaq Tahmid: CS Student, Developer, AI Enthusiast" />
+<img src="./hero.svg" width="100%" alt="Mushtaq Tahmid: CS Student, Developer, AI Enthusiast. Building Ideas Into Technology"/>
 
 <br/>
 
@@ -37,7 +37,7 @@ class MushtaqTahmid:
 
 Hello! I'm passionate about technology, problem-solving, and building practical software. I enjoy exploring new technologies, collaborating with developers, and turning ideas into functional projects. I'm open to meaningful projects, research, and open-source collaboration.
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## `$ ls ./toolbox`
 
@@ -58,7 +58,7 @@ Hello! I'm passionate about technology, problem-solving, and building practical 
   </tr>
 </table>
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## `$ ./run projects`
 
@@ -87,7 +87,7 @@ Hello! I'm passionate about technology, problem-solving, and building practical 
 
 > More projects and experiments are available in my repositories.
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## `$ git log --stats`
 
@@ -100,7 +100,7 @@ Hello! I'm passionate about technology, problem-solving, and building practical 
 
 </div>
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## `$ cat goals.todo`
 
@@ -111,7 +111,7 @@ Hello! I'm passionate about technology, problem-solving, and building practical 
 - [ ] Participate in hackathons and open-source projects
 - [ ] Connect and collaborate with developers and researchers worldwide
 
----
+<img src="./divider.svg" width="100%" alt=""/>
 
 ## `$ ping mushtaq`
 
