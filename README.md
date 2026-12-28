@@ -1,135 +1,129 @@
-
 <!-- ================================================= -->
-<!-- MOHAMMAD MUSHTAQ TAHMID | GITHUB PROFILE README    -->
+<!-- MOHAMMAD MUSHTAQ TAHMID | TERMINAL THEME README   -->
 <!-- ================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00C9FF&height=200&section=header&text=MUSHTAQ%20TAHMID&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=00FF9C&background=0D1117&center=true&vCenter=true&width=750&height=80&lines=%3E+whoami;%3E+Mohammad+Mushtaq+Tahmid;%3E+CS+Student+%7C+Developer+%7C+AI+Enthusiast;%3E+Building+Ideas+Into+Technology" alt="Mohammad Mushtaq Tahmid: CS Student, Developer, AI Enthusiast" />
 
-<h3>Building Ideas Into Technology 🚀</h3>
+<br/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Mohammad-Mushtaq-Tahmid&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-</p>
-
-<p>
-  <a href="https://github.com/Mohammad-Mushtaq-Tahmid">
-    <img src="https://img.shields.io/badge/GitHub-Mohammad--Mushtaq--Tahmid-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-7B68EE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-00C853?style=for-the-badge"/>
-</p>
+<a href="https://github.com/Mohammad-Mushtaq-Tahmid"><img src="https://img.shields.io/badge/github-Mohammad--Mushtaq--Tahmid-0D1117?style=flat-square&logo=github&logoColor=00FF9C" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/focus-Artificial_Intelligence-0D1117?style=flat-square&labelColor=00FF9C" alt="Focus: Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/status-Open_to_Collaboration-0D1117?style=flat-square&labelColor=FFB000" alt="Open to collaboration"/>
+<img src="https://komarev.com/ghpvc/?username=Mohammad-Mushtaq-Tahmid&label=visitors&color=00A86B&style=flat-square" alt="Profile views"/>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## `$ cat about_me.py`
 
-Hello! I'm **Mohammad Mushtaq Tahmid**, a Computer Science and Technology undergraduate at **Nanjing Tech University, China**.
+```python
+class MushtaqTahmid:
+    role       = "Computer Science & Technology Undergraduate"
+    university = "Nanjing Tech University, China"
+    interests  = ["Artificial Intelligence", "Machine Learning",
+                  "Software Development", "Cybersecurity"]
+    research   = ["Blockchain", "Federated Learning"]
 
-I'm passionate about technology, problem-solving, and building practical software solutions. My interests include Artificial Intelligence, Machine Learning, software development, and cybersecurity.
+    def exploring(self):
+        return ["Web Development", "Software Engineering",
+                "Secure System Design"]
 
-I enjoy exploring new technologies, collaborating with developers, and turning ideas into functional projects.
+    def mindset(self):
+        return "Keep learning, experimenting, and improving."
+```
 
-- 🎓 Computer Science & Technology undergraduate at Nanjing Tech University.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Exploring web development, mobile applications, and software engineering.
-- 🔐 Interested in cybersecurity and secure system design.
-- 🧠 Exploring Blockchain and Federated Learning research.
-- 🌱 Continuously learning, experimenting, and improving.
-- 🤝 Open to meaningful projects, research, and open-source collaboration.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,js,html,css&theme=dark" />
-</p>
-
-### Development Tools & Frameworks
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,flutter,dart,firebase&theme=dark" />
-</p>
-
-### Areas of Interest
-
-<p>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-CC0000?style=flat-square&logo=hackthebox&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blockchain-121D33?style=flat-square&logo=bitcoin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Federated%20Learning-0078D4?style=flat-square"/>
-</p>
+Hello! I'm passionate about technology, problem-solving, and building practical software. I enjoy exploring new technologies, collaborating with developers, and turning ideas into functional projects. I'm open to meaningful projects, research, and open-source collaboration.
 
 ---
 
-## 🚀 Featured Projects
+## `$ ls ./toolbox`
 
-### 🏦 TierGuard — AI-Powered Banking Security Agent
+<table>
+  <tr>
+    <td><b>languages/</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,python,js,html,css&theme=dark" alt="C, Python, JavaScript, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td><b>tools/</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,firebase&theme=dark" alt="Git, GitHub, VS Code, Firebase"/></td>
+  </tr>
+  <tr>
+    <td><b>interests/</b></td>
+    <td>
+      <code>Artificial Intelligence</code> <code>Machine Learning</code> <code>Cybersecurity</code> <code>Blockchain</code> <code>Federated Learning</code>
+    </td>
+  </tr>
+</table>
 
-Exploring AI-powered banking security with permission-based access and secure agent workflows.
+---
 
-### 🌐 Innovation Club Web
+## `$ ./run projects`
 
-A web development project focused on building a website for a university innovation club.
-
-### 🇨🇳 Chinese Learner Project
-
-A cross-platform Flutter application designed to help students learn Mandarin Chinese.
-
-### 🔬 Federated Learning & Blockchain Research
-
-Exploring Python-based simulation, cryptography, data traceability, and blockchain-based incentive and evaluation mechanisms.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏦 TierGuard</h3>
+      <b>AI-Powered Banking Security Agent</b>
+      <p>Exploring AI-powered banking security with permission-based access and secure agent workflows.</p>
+      <code>AI</code> <code>Security</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌐 Innovation Club Web</h3>
+      <b>University Club Website</b>
+      <p>A web development project focused on building a website for a university innovation club.</p>
+      <code>Web</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔬 FL × Blockchain</h3>
+      <b>Research</b>
+      <p>Exploring Python-based simulation, cryptography, data traceability, and blockchain-based incentive and evaluation mechanisms.</p>
+      <code>Python</code> <code>Research</code>
+    </td>
+  </tr>
+</table>
 
 > More projects and experiments are available in my repositories.
 
 ---
 
-## 📊 GitHub Statistics
+## `$ git log --stats`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Mushtaq-Tahmid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Mushtaq-Tahmid&show_icons=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=FFB000&text_color=C9D1D9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Mushtaq-Tahmid&layout=compact&hide=dart&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top languages"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Mushtaq-Tahmid&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Mohammad-Mushtaq-Tahmid&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Mohammad-Mushtaq-Tahmid&hide_border=true&background=0D1117&ring=00FF9C&fire=FFB000&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## 🎯 Current Goals
+## `$ cat goals.todo`
 
-- Strengthen my programming and problem-solving foundations.
-- Build practical AI and Machine Learning projects.
-- Improve my software engineering skills.
-- Explore cybersecurity and blockchain applications.
-- Participate in hackathons and open-source projects.
-- Connect and collaborate with developers and researchers worldwide.
+- [ ] Strengthen my programming and problem-solving foundations
+- [ ] Build practical AI and Machine Learning projects
+- [ ] Improve my software engineering skills
+- [ ] Explore cybersecurity and blockchain applications
+- [ ] Participate in hackathons and open-source projects
+- [ ] Connect and collaborate with developers and researchers worldwide
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with people who enjoy building, learning, and sharing ideas.
+## `$ ping mushtaq`
 
 <div align="center">
 
-<a href="https://github.com/Mohammad-Mushtaq-Tahmid">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+I'm always interested in connecting with people who enjoy building, learning, and sharing ideas.
 
-<br/><br/>
+<a href="https://github.com/Mohammad-Mushtaq-Tahmid"><img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Connect on GitHub"/></a>
 
-**"Stay curious. Keep building. Never stop learning."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00C9FF&height=100&section=footer" width="100%"/>
+```text
+> "Stay curious. Keep building. Never stop learning."
+> connection closed. see you soon_
+```
 
 </div>
